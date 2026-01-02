@@ -1,0 +1,34 @@
+[
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-mergeDebugResources-4:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-mergeDebugResources-4:\\layout\\fragment_settings.xml",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\layout\\fragment_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-mergeDebugResources-4:\\layout\\fragment_logs.xml",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\layout\\fragment_logs.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-mergeDebugResources-4:\\layout\\activity_login.xml",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-mergeDebugResources-4:\\layout\\item_settings_row.xml",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\layout\\item_settings_row.xml"
+    },
+    {
+        "merged": "com.epsystem.app-mergeDebugResources-4:/layout/fragment_settings.xml",
+        "source": "com.epsystem.app-main-7:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-mergeDebugResources-4:\\layout\\item_log.xml",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\layout\\item_log.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-mergeDebugResources-4:\\layout\\fragment_dashboard.xml",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\layout\\fragment_dashboard.xml"
+    }
+]

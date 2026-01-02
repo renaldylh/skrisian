@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#FFFFFF</color>
+    <color name="background">#000000</color>
+    <color name="background_dark">#000000</color>
+    <color name="badge_danger">#FF453A</color>
+    <color name="badge_danger_bg">#FF453A</color>
+    <color name="black">#000000</color>
+    <color name="border">#3A3A3C</color>
+    <color name="bottom_nav_background">#000000</color>
+    <color name="button_disabled">#3A3A3C</color>
+    <color name="button_primary">#FFFFFF</color>
+    <color name="button_primary_text">#000000</color>
+    <color name="card_background">#1C1C1E</color>
+    <color name="card_background_dark">#141414</color>
+    <color name="card_background_light">#2C2C2E</color>
+    <color name="danger">#FF453A</color>
+    <color name="danger_bg">#3D1A1A</color>
+    <color name="divider">#3A3A3C</color>
+    <color name="door_locked">#30D158</color>
+    <color name="door_locked_bg">#1A3D2A</color>
+    <color name="door_unlocked">#FF453A</color>
+    <color name="door_unlocked_bg">#3D1A1A</color>
+    <color name="error">#FF453A</color>
+    <color name="error_light">#3D1A1A</color>
+    <color name="gradient_danger_end">#1C1C1E</color>
+    <color name="gradient_danger_start">#2D1515</color>
+    <color name="info">#0A84FF</color>
+    <color name="info_light">#0A2A4D</color>
+    <color name="input_background">#1C1C1E</color>
+    <color name="input_border">#3A3A3C</color>
+    <color name="input_hint">#636366</color>
+    <color name="live">#30D158</color>
+    <color name="nav_selected">#FFFFFF</color>
+    <color name="nav_unselected">#636366</color>
+    <color name="offline">#FF453A</color>
+    <color name="online">#30D158</color>
+    <color name="overlay">#B3000000</color>
+    <color name="primary">#FFFFFF</color>
+    <color name="primary_dark">#E0E0E0</color>
+    <color name="primary_light">#FFFFFF</color>
+    <color name="success">#30D158</color>
+    <color name="success_light">#1A3D2A</color>
+    <color name="surface">#000000</color>
+    <color name="surface_dark">#000000</color>
+    <color name="text_black">#000000</color>
+    <color name="text_hint">#636366</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#8E8E93</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="warning">#FF9F0A</color>
+    <color name="warning_light">#3D2A0A</color>
+    <color name="white">#FFFFFF</color>
+    <dimen name="bottom_nav_height">56dp</dimen>
+    <dimen name="button_corner_radius">12dp</dimen>
+    <dimen name="button_height">52dp</dimen>
+    <dimen name="button_height_small">40dp</dimen>
+    <dimen name="camera_height">240dp</dimen>
+    <dimen name="card_corner_radius">16dp</dimen>
+    <dimen name="card_elevation">4dp</dimen>
+    <dimen name="icon_lg">32dp</dimen>
+    <dimen name="icon_md">24dp</dimen>
+    <dimen name="icon_sm">16dp</dimen>
+    <dimen name="icon_xl">48dp</dimen>
+    <dimen name="icon_xxl">64dp</dimen>
+    <dimen name="radius_lg">16dp</dimen>
+    <dimen name="radius_md">12dp</dimen>
+    <dimen name="radius_round">50dp</dimen>
+    <dimen name="radius_sm">8dp</dimen>
+    <dimen name="radius_xl">24dp</dimen>
+    <dimen name="spacing_lg">24dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_xl">32dp</dimen>
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_xxl">48dp</dimen>
+    <dimen name="spacing_xxs">2dp</dimen>
+    <dimen name="status_indicator_size">12dp</dimen>
+    <dimen name="text_headline">32sp</dimen>
+    <dimen name="text_lg">16sp</dimen>
+    <dimen name="text_md">14sp</dimen>
+    <dimen name="text_sm">12sp</dimen>
+    <dimen name="text_xl">20sp</dimen>
+    <dimen name="text_xs">10sp</dimen>
+    <dimen name="text_xxl">24sp</dimen>
+    <string name="about_description">Aplikasi sistem keamanan pintu cerdas berbasis ESP32 dengan fitur notifikasi real-time dan monitoring kamera.</string>
+    <string name="about_developed_by">Dikembangkan oleh</string>
+    <string name="about_developer_name">Tim EPSystem</string>
+    <string name="admin_masuk">Admin Masuk</string>
+    <string name="akhir_log">AKHIR DARI LOG</string>
+    <string name="aktif">Aktif</string>
+    <string name="app_name">EPSYSTEM</string>
+    <string name="app_version">v1.0.0</string>
+    <string name="bahaya">BAHAYA</string>
+    <string name="baru_saja">Baru saja</string>
+    <string name="batal">Batal</string>
+    <string name="btn_lock">Kunci</string>
+    <string name="btn_unlock">Buka Kunci</string>
+    <string name="camera_error">Gagal memuat kamera</string>
+    <string name="camera_feed">Kamera ESP32</string>
+    <string name="cancel">Batal</string>
+    <string name="confirm">Konfirmasi</string>
+    <string name="confirm_password">Konfirmasi Kata Sandi</string>
+    <string name="current_password">Kata Sandi Saat Ini</string>
+    <string name="dashboard_title">Dashboard</string>
+    <string name="dialog_about">Tentang Aplikasi</string>
+    <string name="dialog_change_password">Ubah Kata Sandi</string>
+    <string name="dialog_esp32_management">Manajemen ESP32</string>
+    <string name="dialog_notification_type">Jenis Notifikasi</string>
+    <string name="dialog_profile">Profil Saya</string>
+    <string name="dialog_sound_settings">Suara Peringatan</string>
+    <string name="door_locked">Terkunci</string>
+    <string name="door_status">Status Pintu</string>
+    <string name="door_unlocked">Terbuka</string>
+    <string name="email_hint">user@epsystem.io</string>
+    <string name="email_label">Nama Pengguna / Email</string>
+    <string name="error">Terjadi kesalahan</string>
+    <string name="error_email_required">Email harus diisi</string>
+    <string name="error_login_failed">Login gagal. Periksa email dan password Anda.</string>
+    <string name="error_password_required">Password harus diisi</string>
+    <string name="esp32_cam">ESP32-CAM</string>
+    <string name="firebase_database_url" translatable="false">https://epsystem-970c2-default-rtdb.asia-southeast1.firebasedatabase.app</string>
+    <string name="gcm_defaultSenderId" translatable="false">1053473151976</string>
+    <string name="gerakan_terdeteksi">Gerakan Terdeteksi</string>
+    <string name="google_api_key" translatable="false">AIzaSyDFVRhpEE4lXl5y4Cex7-u8ftd_EAcdiPk</string>
+    <string name="google_app_id" translatable="false">1:1053473151976:android:5b20ef8f12c391a454225d</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyDFVRhpEE4lXl5y4Cex7-u8ftd_EAcdiPk</string>
+    <string name="google_storage_bucket" translatable="false">epsystem-970c2.firebasestorage.app</string>
+    <string name="hari_ini">HARI INI</string>
+    <string name="jenis_notifikasi">Jenis Notifikasi</string>
+    <string name="keluar">Keluar</string>
+    <string name="kemarin">KEMARIN</string>
+    <string name="koneksi_terputus">Koneksi Terputus</string>
+    <string name="last_activity">Aktivitas Terakhir</string>
+    <string name="live">LIVE</string>
+    <string name="loading">Memuat...</string>
+    <string name="login_button">MASUK</string>
+    <string name="login_subtitle">MASUK PENGGUNA</string>
+    <string name="login_title">EPSYSTEM</string>
+    <string name="logs_empty">Tidak ada riwayat</string>
+    <string name="logs_title">LOG SISTEM</string>
+    <string name="manajemen_esp32">Manajemen ESP32</string>
+    <string name="nav_dashboard">Dasbor</string>
+    <string name="nav_logs">Logs</string>
+    <string name="nav_settings">Pengaturan</string>
+    <string name="new_password">Kata Sandi Baru</string>
+    <string name="no">Tidak</string>
+    <string name="nonaktif">Nonaktif</string>
+    <string name="notification_access">Notifikasi Akses Pintu</string>
+    <string name="notification_channel_desc">Notifikasi untuk aktivitas pintu</string>
+    <string name="notification_channel_name">Notifikasi EPSystem</string>
+    <string name="notification_motion">Notifikasi Gerakan</string>
+    <string name="notification_section">NOTIFIKASI</string>
+    <string name="notifikasi_aktif">%d Aktif</string>
+    <string name="offline_status">OFFLINE</string>
+    <string name="ok">OK</string>
+    <string name="online_status">ONLINE</string>
+    <string name="password_changed">Kata sandi berhasil diubah</string>
+    <string name="password_hint">Password</string>
+    <string name="password_label">Kata Sandi</string>
+    <string name="password_mismatch">Konfirmasi kata sandi tidak cocok</string>
+    <string name="pintu_terkunci">Pintu Terkunci</string>
+    <string name="profil_saya">Profil Saya</string>
+    <string name="profile_created">Bergabung Sejak</string>
+    <string name="profile_email">Email</string>
+    <string name="profile_name">Nama</string>
+    <string name="project_id" translatable="false">epsystem-970c2</string>
+    <string name="retry">Coba Lagi</string>
+    <string name="section_akun">AKUN</string>
+    <string name="section_lainnya">LAINNYA</string>
+    <string name="section_notifikasi">NOTIFIKASI</string>
+    <string name="section_perangkat">PERANGKAT</string>
+    <string name="settings_auto_lock">Kunci Otomatis</string>
+    <string name="settings_auto_lock_desc">Kunci pintu otomatis setelah 30 detik</string>
+    <string name="settings_esp_ip">Alamat IP ESP32-CAM</string>
+    <string name="settings_logout">Keluar</string>
+    <string name="settings_logout_confirm">Apakah Anda yakin ingin keluar?</string>
+    <string name="settings_notify_access">Notifikasi Akses</string>
+    <string name="settings_notify_access_desc">Terima notifikasi saat pintu dibuka/dikunci</string>
+    <string name="settings_notify_motion">Notifikasi Gerakan</string>
+    <string name="settings_notify_motion_desc">Terima notifikasi saat terdeteksi gerakan</string>
+    <string name="settings_save">Simpan</string>
+    <string name="settings_saved">Pengaturan disimpan</string>
+    <string name="settings_title">Pengaturan Umum</string>
+    <string name="simpan">Simpan</string>
+    <string name="snapshot">SNAPSHOT</string>
+    <string name="sound_alarm">Alarm</string>
+    <string name="sound_bell">Bell</string>
+    <string name="sound_default">Default</string>
+    <string name="sound_enabled">Suara Aktif</string>
+    <string name="sound_silent">Tanpa Suara</string>
+    <string name="status_perangkat">Status Perangkat</string>
+    <string name="status_rumah">STATUS RUMAH</string>
+    <string name="suara_peringatan">Suara Peringatan</string>
+    <string name="tentang_aplikasi">Tentang Aplikasi</string>
+    <string name="terbuka">TERBUKA</string>
+    <string name="terkunci">TERKUNCI</string>
+    <string name="ubah_kata_sandi">Ubah Kata Sandi</string>
+    <string name="unit_count">2 Unit</string>
+    <string name="wajah_asing">Wajah Asing</string>
+    <string name="yes">Ya</string>
+    <style name="TextAppearance.EPSystem.ListSubtitle" parent="TextAppearance.MaterialComponents.Body2">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+    <style name="TextAppearance.EPSystem.ListTitle" parent="TextAppearance.MaterialComponents.Body1">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+    <style name="TextAppearance.EPSystem.SectionHeader" parent="TextAppearance.MaterialComponents.Caption">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:letterSpacing">0.1</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+    <style name="Theme.DoorlockApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        
+        <item name="colorPrimary">@color/white</item>
+        <item name="colorPrimaryVariant">@color/white</item>
+        <item name="colorOnPrimary">@color/black</item>
+        
+        <item name="colorSecondary">@color/white</item>
+        <item name="colorSecondaryVariant">@color/white</item>
+        <item name="colorOnSecondary">@color/black</item>
+        
+        <item name="android:statusBarColor">@color/black</item>
+        <item name="android:navigationBarColor">@color/black</item>
+        
+        <item name="android:windowBackground">@color/black</item>
+        
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+    </style>
+    <style name="Theme.DoorlockApp.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+        <item name="android:statusBarColor">@color/black</item>
+    </style>
+    <style name="Widget.Doorlock.BottomNavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@android:color/transparent</item>
+    </style>
+    <style name="Widget.EPSystem.BottomNavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@android:color/transparent</item>
+    </style>
+    <style name="Widget.EPSystem.Button.White" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/white</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="cornerRadius">28dp</item>
+        <item name="android:paddingTop">16dp</item>
+        <item name="android:paddingBottom">16dp</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.1</item>
+    </style>
+    <style name="Widget.EPSystem.Card" parent="Widget.MaterialComponents.CardView">
+        <item name="cardElevation">0dp</item>
+        <item name="cardCornerRadius">12dp</item>
+        <item name="cardBackgroundColor">@color/card_background</item>
+    </style>
+    <style name="Widget.EPSystem.TextInputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/input_border</item>
+        <item name="boxStrokeWidth">0dp</item>
+        <item name="boxStrokeWidthFocused">0dp</item>
+        <item name="hintEnabled">false</item>
+        <item name="boxCornerRadiusBottomEnd">0dp</item>
+        <item name="boxCornerRadiusBottomStart">0dp</item>
+        <item name="boxCornerRadiusTopEnd">0dp</item>
+        <item name="boxCornerRadiusTopStart">0dp</item>
+        <item name="boxBackgroundColor">@android:color/transparent</item>
+    </style>
+</resources>

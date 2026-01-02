@@ -1,0 +1,270 @@
+[
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\drawable_ic_volume.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\drawable\\ic_volume.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\drawable_ic_settings.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\drawable\\ic_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\drawable_ic_dashboard.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\drawable\\ic_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\drawable_ic_motion.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\drawable\\ic_motion.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\drawable_ic_wifi.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\drawable\\ic_wifi.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\drawable_bg_badge_danger.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\drawable\\bg_badge_danger.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\drawable_ic_logs.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\drawable\\ic_logs.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\drawable_ic_chevron_right.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\drawable\\ic_chevron_right.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\mipmap-hdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\mipmap-hdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\drawable_bg_camera_placeholder.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\drawable\\bg_camera_placeholder.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\drawable_ic_refresh.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\drawable\\ic_refresh.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\drawable_ic_error.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\drawable\\ic_error.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\layout_fragment_dashboard.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\layout\\fragment_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\drawable_ic_lock_open.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\drawable\\ic_lock_open.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\menu\\bottom_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\drawable_ic_person.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\drawable\\ic_person.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\navigation_nav_graph.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\navigation\\nav_graph.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\mipmap-xhdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\mipmap-xhdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\mipmap-xxxhdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\mipmap-xxxhdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\drawable_ic_info.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\drawable\\ic_info.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\drawable_bg_badge_status.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\drawable\\bg_badge_status.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\layout_item_log.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\layout\\item_log.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\drawable_ic_arrow_login.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\drawable\\ic_arrow_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\drawable_indicator_online.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\drawable\\indicator_online.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\drawable_ic_camera.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\drawable\\ic_camera.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\drawable_ic_notification.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\drawable\\ic_notification.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\mipmap-mdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\mipmap-mdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\drawable_indicator_offline.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\drawable\\indicator_offline.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\drawable_ic_help.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\drawable\\ic_help.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\drawable_ic_shield_check.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\drawable\\ic_shield_check.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\drawable_ic_visibility_off.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\drawable\\ic_visibility_off.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\layout_fragment_settings.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\layout\\fragment_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\drawable_ic_house_lock.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\drawable\\ic_house_lock.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\drawable_ic_email.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\drawable\\ic_email.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\drawable_ic_shield_lock.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\drawable\\ic_shield_lock.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\drawable_bg_gradient_login.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\drawable\\bg_gradient_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\mipmap-hdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\mipmap-hdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\drawable_indicator_locked.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\drawable\\indicator_locked.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\layout_fragment_logs.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\layout\\fragment_logs.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\mipmap-xxhdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\mipmap-xxhdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\mipmap-xxhdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\mipmap-xxhdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\layout_item_settings_row.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\layout\\item_settings_row.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\drawable_bg_input_field.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\drawable\\bg_input_field.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\color_bottom_nav_item_color.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\color\\bottom_nav_item_color.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\drawable_ic_lock_logo.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\drawable\\ic_lock_logo.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\drawable_ic_warning_filled.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\drawable\\ic_warning_filled.xml"
+    },
+    {
+        "merged": "com.epsystem.app-merged_res-5:/layout_fragment_settings.xml.flat",
+        "source": "com.epsystem.app-main-7:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\drawable_bg_badge_online.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\drawable\\bg_badge_online.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\mipmap-xhdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\mipmap-xhdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\drawable_ic_check_circle.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\drawable\\ic_check_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\mipmap-xxxhdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\mipmap-xxxhdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\drawable_ic_grid.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\drawable\\ic_grid.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\drawable_ic_shield_lock_white.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\drawable\\ic_shield_lock_white.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\drawable_bg_icon_button.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\drawable\\bg_icon_button.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\drawable_ic_visibility.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\drawable\\ic_visibility.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\drawable_ic_lock.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\drawable\\ic_lock.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\drawable_ic_lock_closed.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\drawable\\ic_lock_closed.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\drawable_ic_logout.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\drawable\\ic_logout.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\mipmap-mdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\mipmap-mdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-merged_res-5:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\9.0-milestone-1\\com.epsystem.app-main-7:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    }
+]

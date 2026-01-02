@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1053473151976",
+    "firebase_url": "https://epsystem-970c2-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "epsystem-970c2",
+    "storage_bucket": "epsystem-970c2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1053473151976:android:5b20ef8f12c391a454225d",
+        "android_client_info": {
+          "package_name": "com.epsystem.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFVRhpEE4lXl5y4Cex7-u8ftd_EAcdiPk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

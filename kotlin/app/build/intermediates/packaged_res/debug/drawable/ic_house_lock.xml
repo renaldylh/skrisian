@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <!-- House outline -->
+    <path
+        android:strokeColor="#8E8E93"
+        android:strokeWidth="2"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M50,15L15,45L15,85L85,85L85,45L50,15z"/>
+    <!-- House roof -->
+    <path
+        android:strokeColor="#8E8E93"
+        android:strokeWidth="2"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M10,45L50,10L90,45"/>
+    <!-- Lock body -->
+    <path
+        android:fillColor="#8E8E93"
+        android:pathData="M35,55L35,75L65,75L65,55L35,55z"/>
+    <!-- Lock shackle -->
+    <path
+        android:strokeColor="#8E8E93"
+        android:strokeWidth="3"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M40,55L40,45C40,38 44,35 50,35C56,35 60,38 60,45L60,55"/>
+    <!-- Keyhole -->
+    <path
+        android:fillColor="#1C1C1E"
+        android:pathData="M50,59 A4,4 0 1,0 50,67 A4,4 0 1,0 50,59"/>
+    <!-- Red dot indicator -->
+    <path
+        android:fillColor="#FF453A"
+        android:pathData="M50,75 A3,3 0 1,0 50,81 A3,3 0 1,0 50,75"/>
+</vector>

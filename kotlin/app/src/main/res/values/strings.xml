@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EPSYSTEM</string>
+    
+    <!-- Login -->
+    <string name="login_title">EPSYSTEM</string>
+    <string name="login_subtitle">MASUK PENGGUNA</string>
+    <string name="email_label">Nama Pengguna / Email</string>
+    <string name="email_hint">user@epsystem.io</string>
+    <string name="password_label">Kata Sandi</string>
+    <string name="password_hint">Password</string>
+    <string name="login_button">MASUK</string>
+    <string name="app_version">v1.0.0</string>
+    
+    <!-- Navigation -->
+    <string name="nav_dashboard">Dasbor</string>
+    <string name="nav_logs">Logs</string>
+    <string name="nav_settings">Pengaturan</string>
+    
+    <!-- Dashboard -->
+    <string name="dashboard_title">Dashboard</string>
+    <string name="online_status">ONLINE</string>
+    <string name="offline_status">OFFLINE</string>
+    <string name="notification_section">NOTIFIKASI</string>
+    <string name="status_rumah">STATUS RUMAH</string>
+    <string name="terkunci">TERKUNCI</string>
+    <string name="terbuka">TERBUKA</string>
+    <string name="snapshot">SNAPSHOT</string>
+    <string name="bahaya">BAHAYA</string>
+    <string name="baru_saja">Baru saja</string>
+    
+    <!-- Logs -->
+    <string name="logs_title">LOG SISTEM</string>
+    <string name="live">LIVE</string>
+    <string name="hari_ini">HARI INI</string>
+    <string name="kemarin">KEMARIN</string>
+    <string name="akhir_log">AKHIR DARI LOG</string>
+    <string name="logs_empty">Tidak ada riwayat</string>
+    
+    <!-- Log Types -->
+    <string name="wajah_asing">Wajah Asing</string>
+    <string name="admin_masuk">Admin Masuk</string>
+    <string name="gerakan_terdeteksi">Gerakan Terdeteksi</string>
+    <string name="pintu_terkunci">Pintu Terkunci</string>
+    <string name="koneksi_terputus">Koneksi Terputus</string>
+    
+    <!-- Settings -->
+    <string name="settings_title">Pengaturan Umum</string>
+    <string name="section_notifikasi">NOTIFIKASI</string>
+    <string name="section_perangkat">PERANGKAT</string>
+    <string name="section_akun">AKUN</string>
+    <string name="section_lainnya">LAINNYA</string>
+    
+    <string name="jenis_notifikasi">Jenis Notifikasi</string>
+    <string name="suara_peringatan">Suara Peringatan</string>
+    <string name="aktif">Aktif</string>
+    
+    <string name="manajemen_esp32">Manajemen ESP32</string>
+    <string name="esp32_cam">ESP32-CAM</string>
+    <string name="status_perangkat">Status Perangkat</string>
+    <string name="unit_count">2 Unit</string>
+    
+    <string name="profil_saya">Profil Saya</string>
+    <string name="ubah_kata_sandi">Ubah Kata Sandi</string>
+    
+    <string name="tentang_aplikasi">Tentang Aplikasi</string>
+    <string name="keluar">Keluar</string>
+    <string name="settings_logout_confirm">Apakah Anda yakin ingin keluar?</string>
+    
+    <!-- Common -->
+    <string name="loading">Memuat...</string>
+    <string name="error">Terjadi kesalahan</string>
+    <string name="retry">Coba Lagi</string>
+    <string name="cancel">Batal</string>
+    <string name="confirm">Konfirmasi</string>
+    <string name="yes">Ya</string>
+    <string name="no">Tidak</string>
+    <string name="ok">OK</string>
+    
+    <!-- Error Messages -->
+    <string name="error_email_required">Email harus diisi</string>
+    <string name="error_password_required">Password harus diisi</string>
+    <string name="error_login_failed">Login gagal. Periksa email dan password Anda.</string>
+    
+    <!-- Notifications -->
+    <string name="notification_channel_name">Notifikasi EPSystem</string>
+    <string name="notification_channel_desc">Notifikasi untuk aktivitas pintu</string>
+
+    <!-- Camera -->
+    <string name="camera_feed">Kamera ESP32</string>
+    <string name="camera_error">Gagal memuat kamera</string>
+    
+    <!-- Door -->
+    <string name="door_status">Status Pintu</string>
+    <string name="door_locked">Terkunci</string>
+    <string name="door_unlocked">Terbuka</string>
+    <string name="btn_lock">Kunci</string>
+    <string name="btn_unlock">Buka Kunci</string>
+    <string name="last_activity">Aktivitas Terakhir</string>
+    
+    <!-- Settings extras -->
+    <string name="settings_esp_ip">Alamat IP ESP32-CAM</string>
+    <string name="settings_save">Simpan</string>
+    <string name="settings_saved">Pengaturan disimpan</string>
+    <string name="settings_logout">Keluar</string>
+    <string name="settings_notify_motion">Notifikasi Gerakan</string>
+    <string name="settings_notify_motion_desc">Terima notifikasi saat terdeteksi gerakan</string>
+    <string name="settings_notify_access">Notifikasi Akses</string>
+    <string name="settings_notify_access_desc">Terima notifikasi saat pintu dibuka/dikunci</string>
+    <string name="settings_auto_lock">Kunci Otomatis</string>
+    <string name="settings_auto_lock_desc">Kunci pintu otomatis setelah 30 detik</string>
+    
+    <!-- Settings Dialogs -->
+    <string name="dialog_notification_type">Jenis Notifikasi</string>
+    <string name="dialog_sound_settings">Suara Peringatan</string>
+    <string name="dialog_esp32_management">Manajemen ESP32</string>
+    <string name="dialog_profile">Profil Saya</string>
+    <string name="dialog_change_password">Ubah Kata Sandi</string>
+    <string name="dialog_about">Tentang Aplikasi</string>
+    
+    <string name="notification_motion">Notifikasi Gerakan</string>
+    <string name="notification_access">Notifikasi Akses Pintu</string>
+    
+    <string name="sound_default">Default</string>
+    <string name="sound_bell">Bell</string>
+    <string name="sound_alarm">Alarm</string>
+    <string name="sound_silent">Tanpa Suara</string>
+    <string name="sound_enabled">Suara Aktif</string>
+    
+    <string name="profile_email">Email</string>
+    <string name="profile_name">Nama</string>
+    <string name="profile_created">Bergabung Sejak</string>
+    
+    <string name="current_password">Kata Sandi Saat Ini</string>
+    <string name="new_password">Kata Sandi Baru</string>
+    <string name="confirm_password">Konfirmasi Kata Sandi</string>
+    <string name="password_changed">Kata sandi berhasil diubah</string>
+    <string name="password_mismatch">Konfirmasi kata sandi tidak cocok</string>
+    
+    <string name="about_developed_by">Dikembangkan oleh</string>
+    <string name="about_developer_name">Tim EPSystem</string>
+    <string name="about_description">Aplikasi sistem keamanan pintu cerdas berbasis ESP32 dengan fitur notifikasi real-time dan monitoring kamera.</string>
+    
+    <string name="nonaktif">Nonaktif</string>
+    <string name="notifikasi_aktif">%d Aktif</string>
+    <string name="simpan">Simpan</string>
+    <string name="batal">Batal</string>
+</resources>
